@@ -1,0 +1,6 @@
+package org.tnsif.cg.c2tc.finalkeyworddemonstration;
+
+public class FinalOnVariable {
+	
+
+}
