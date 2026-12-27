@@ -1,33 +1,39 @@
 package org.tnsif.cg.c2tc.userdefinedinput;
 import java.util.Scanner;
+
 public class AdvancedScannerMethod {
 
 	public static void main(String[] args) {
-		Scanner scan=new Scanner(System.in);
-		System.out.println("Enter some data(you can numbers or text)");
+		Scanner scan = new Scanner(System.in);
+		System.out.println();
+		double balance = 10000;
 		
-		while(scan.hasNext())
-		{
-			if(scan.hasNextInt())
-				
+		System.out.println("Balance :"+ balance);
+		
+		while(scan.hasNext()) {
 			{
-				 int intValue=scan.nextInt();
-				 System.out.println("Read integer : " + intValue);
-				 scan.nextLine();
+				if(scan.hasNextInt())
+				{
+					int amount = scan.nextInt();
+					balance = balance+amount;
+					System.out.println("Deposit : " +amount+ " " + "Balance : "+balance);
+				}
+				else if(scan.hasNextDouble()) {
+					int amount = scan.nextInt();
+					balance = balance+amount;
+					System.out.println("Deposit : " +amount+ " " + "Balance : "+balance);
+				}
+				else {
+					String text = scan.next();
+					if(text.equals("exit")) {
+						break;
+					}
+					System.out.println("Invalid amount : ");
+				}
 			}
-	   else if(scan.hasNextDouble())
-			{
-				double doubleValue =scan.nextDouble();
-				System.out.println("Read a double "+ doubleValue);
-				scan.nextLine();
-			}
-			else
-			{
-				String stringvalue =scan.next();
-				System.out.println("Unkown input");
-			}
+			
 		}
-       scan.close();
+
 	}
 
 }

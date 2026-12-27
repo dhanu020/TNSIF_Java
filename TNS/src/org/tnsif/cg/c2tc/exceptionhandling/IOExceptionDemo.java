@@ -1,7 +1,7 @@
 package org.tnsif.cg.c2tc.exceptionhandling;
 import java.io.BufferedReader;
 import java.io.FileReader;
-public class IOException {
+public class IOExceptionDemo {
 
 	public static void main(String[] args) throws java.io.IOException 
 	{

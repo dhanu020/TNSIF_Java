@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2tc.keywords;
+package org.tnsif.cg.c2tc.super_this_instanceofDemo;
 
 
 class PaymentMethod

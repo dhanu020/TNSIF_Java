@@ -8,8 +8,11 @@ public class StackDemo {
 		stackobj.push("Type A");
 		stackobj.push("Type B");
 		stackobj.push("Delete C");
+		
 		System.out.println("Stack :"+stackobj);
+		
 		System.out.println("Peek :"+stackobj.peek());
+		
 		System.out.println("Remove the element :"+stackobj.pop());
 		System.out.println("Remove the element :"+stackobj.pop());
 		System.out.println("Remaining :"+stackobj);
