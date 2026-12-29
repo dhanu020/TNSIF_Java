@@ -1,17 +1,11 @@
 package org.tnsif.cg.c2tc.markerinterface;
 
 public class MarkerInterfaceDemo {
-	public static void main(String[] args) {
-		Registration s1=new Student(101,"Neha",12000,"Python");
-		Registration s2=new Student(102,"Hema",30000,"Java");
-		
-		if(s1 instanceof Registration) {
-			System.out.println("Student is Registred");
-		}
-		else
-		{
-			System.out.println("Student is not Registered");
-		}
 
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Registration s1=new Student(101,"Karna",12000,"Java");
+		Registration s2=new Student(102,"Dharma",12000,"Python");
 	}
+
 }
